@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Escalope de Veau",
+    "price": 14.5,
+    "image": "src/assets/bburger.jpeg",
+    "description": "Roasted duck breast served pink with gratin potato and griottine cherry sauce."
+  },
+  {
+    "id": 2,
+    "name": "Grilled Beef Steak",
+    "price": 18.0,
+    "image": "src/assets/steak.jpeg",
+    "description": "Juicy grilled beef steak served with butter vegetables and pepper sauce."
+  },
+  {
+    "id": 3,
+    "name": "Chicken Alfredo Pasta",
+    "price": 12.0,
+    "image": "src/assets/pasta.jpeg",
+    "description": "Creamy Alfredo pasta topped with grilled chicken and fresh parsley."
+  },
+  {
+    "id": 4,
+    "name": "Classic Cheeseburger",
+    "price": 10.5,
+    "image": "src/assets/cheeseburger.jpeg",
+    "description": "Beef patty, cheddar cheese, caramelized onions and special house sauce."
+  },
+  {
+    "id": 5,
+    "name": "Margherita Pizza",
+    "price": 11.0,
+    "image": "src/assets/pizza.jpeg",
+    "description": "Fresh tomato, mozzarella, basil leaves and olive oil with thin crust."
+  },
+  {
+    "id": 6,
+    "name": "Caesar Salad",
+    "price": 8.5,
+    "image": "src/assets/salad.jpeg",
+    "description": "Crispy lettuce, parmesan, garlic croutons and creamy caesar dressing."
+  }
+]
