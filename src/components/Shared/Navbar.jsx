@@ -17,7 +17,7 @@ export default function Navbar() {
   return (
     <>
       {/* Navbar */}
-      <div className="fixed top-0 left-0 right-0 bg-black/40 backdrop-blur-lg shadow-lg z-50 text-white py-3 px-4 flex justify-between items-center">
+      <div className="fixed top-0 left-0 right-0 bg-black/90 backdrop-blur-lg shadow-lg z-50 text-white py-3 px-4 flex justify-between items-center">
         {/* Left */}
         <div className="flex items-center gap-4">
           <button onClick={() => setOpen(true)} className="lg:hidden">
